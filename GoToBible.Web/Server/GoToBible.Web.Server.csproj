@@ -24,10 +24,10 @@
   <ItemGroup>
     <PackageReference
       Include="Microsoft.AspNetCore.Components.WebAssembly.Server"
-      Version="10.0.15"
+      Version="10.0.16"
     />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.15" />
-    <PackageReference Include="Microsoft.Extensions.Caching.SqlServer" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Caching.SqlServer" Version="10.0.16" />
     <PackageReference Include="MySql.EntityFrameworkCore" Version="10.0.12" />
     <PackageReference Include="Pomelo.Extensions.Caching.MySql" Version="2.2.1" />
     <!-- Fix vulnerable dependency of Pomelo.Extensions.Caching.MySql 2.2.1 -->
