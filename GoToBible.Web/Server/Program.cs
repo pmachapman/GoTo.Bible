@@ -37,7 +37,6 @@ builder.Services.AddSingleton<IProvider, BundledTranslations>();
 builder.Services.AddSingleton<IProvider, DigitalBiblePlatformApi>();
 builder.Services.AddSingleton<IProvider, EsvBible>();
 builder.Services.AddSingleton<IProvider, LegacyStandardBible>();
-builder.Services.AddSingleton<IProvider, NltBible>();
 builder.Services.AddSingleton<IProvider, Zefania>();
 
 // Add options for providers that require them
@@ -52,7 +51,6 @@ builder.Services.Configure<EsvBibleOptions>(builder.Configuration.GetSection("Pr
 builder.Services.Configure<LocalResourceOptions>(
     builder.Configuration.GetSection("Providers:LocalResource")
 );
-builder.Services.Configure<NltBibleOptions>(builder.Configuration.GetSection("Providers:NltBible"));
 
 // Load the caching provider
 CacheSettings? cacheConfig = builder

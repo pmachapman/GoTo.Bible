@@ -52,7 +52,6 @@ public abstract class ApiProvider : IProvider
         "DigitalBiblePlatformApi-ENGESH",
         "DigitalBiblePlatformApi-ENGKJV",
         "DigitalBiblePlatformApi-ENGNLH",
-        "DigitalBiblePlatformApi-ENGNLT",
         "DigitalBiblePlatformApi-ENGREV",
         "DigitalBiblePlatformApi-ENGWEB",
     }.AsReadOnly();
