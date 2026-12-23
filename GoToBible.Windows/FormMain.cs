@@ -701,18 +701,6 @@ public sealed partial class FormMain : Form
             // Load the NET Provider
             this.providers.Add(new NetBible(this.cache));
 
-            // Load the NLT Provider
-            string nltApiKey = Settings.Default.NltApiKey;
-            if (!string.IsNullOrWhiteSpace(nltApiKey))
-            {
-                this.providers.Add(
-                    new NltBible(
-                        Options.Create(new NltBibleOptions { ApiKey = nltApiKey }),
-                        this.cache
-                    )
-                );
-            }
-
             // Get the list of blocked providers
             blockedProviders = Settings.Default.BlockedProviders?.Cast<string>().ToList() ?? [];
 
